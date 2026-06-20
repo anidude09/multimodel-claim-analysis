@@ -1,0 +1,11 @@
+.env
+.idea/
+venv/
+__pycache__/
+*.pyc
+**/__pycache__/
+code/cache/
+code/logs/
+.DS_Store
+code.zip
+/output.csv

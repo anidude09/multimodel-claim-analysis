@@ -1,0 +1,4 @@
+anthropic
+Pillow
+pydantic
+python-dotenv
